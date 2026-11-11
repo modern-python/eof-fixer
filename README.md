@@ -179,6 +179,8 @@ be used outside of the pre-commit framework.
 - [PyPI](https://pypi.org/project/eof-fixer)
 - [License](https://github.com/modern-python/eof-fixer/blob/main/LICENSE)
 
+If this project saves you time, consider giving it a star on GitHub.
+
 ## Part of `modern-python`
 
 Browse the full list of templates and libraries in
