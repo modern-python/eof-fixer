@@ -39,6 +39,10 @@ Many POSIX systems expect text files to end with a newline character. Having con
 - Cross-platform compatibility (Windows, macOS, Linux)
 - Check mode (`--check`) to preview changes before applying them
 
+<p align="center">
+  <img src="docs/assets/eof-fixer-sticker.png" alt="eof-fixer sticker" width="240">
+</p>
+
 ## Installation
 
 ### Using uv
